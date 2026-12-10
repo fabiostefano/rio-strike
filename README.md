@@ -17,3 +17,4 @@ Depois de publicado com HTTPS (por exemplo, GitHub Pages), abra o link no celula
 - **iPhone (Safari):** botão Compartilhar → "Adicionar à Tela de Início"
 
 O jogo funciona offline depois da primeira abertura. Para publicar uma nova versão, altere o `CACHE` em `sw.js` (ex.: `rio-strike-v2`).
+
